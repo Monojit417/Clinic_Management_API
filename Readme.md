@@ -1,1 +1,1 @@
-# Clinic Management Systems
+# Clinic Management System
